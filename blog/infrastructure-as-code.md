@@ -128,7 +128,7 @@ apt update && apt install libguestfs-tools -y
 # download Ubuntu 22.04 cloud image
 wget https://cloud-images.ubuntu.com/jammy/current/jammy-server-cloudimg-amd64.img
 # modify the cloud disk image to install QEMU guest agent
-virt-customize -a jammy-server-cloudimg-amd64.img --install qemu-guest-agent --run-command 'systemctl enable qemu-guest-agent'
+virt-customize -a jammy-server-cloudimg-amd64.img --install qemu-guest-agent --run-command 'systemctl enable qemu-guest-agent' --truncate /etc/machine-id
 # create a new VM with VirtIO SCSI controller
 qm create 9000 --name ubuntu-22.04-template --cores 2 --memory 1024 --net0 virtio,bridge=vmbr0 --scsihw virtio-scsi-pci
 # import the disk image to local-lvm storage
