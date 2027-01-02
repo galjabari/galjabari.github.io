@@ -46,6 +46,7 @@ I'm Ghannam Aljabari, a Cybersecurity and Network Engineer passionate about tech
 - [Configure FreeRADIUS with SQL for dynamic ACL assignment](blog/freeradius-sql-acl.md)
 - [Configure Mail Server with Active Directory](blog/configure-mail-ad.md)
 - [Install and configure SNMP on Ubuntu](blog/install-snmp.md)
+- [Install and configure a File Server on Ubuntu](blog/install-file-server.md)
 
 ### Network Automation
 - [Network Automation with Python](blog/automation-python.md)
