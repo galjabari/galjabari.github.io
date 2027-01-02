@@ -90,7 +90,7 @@ Because `guest ok` is omitted (it defaults to `no`), users must authenticate wit
 sudo testparm -s
 ```
 
-Create the private directory, add a Linux user account named `user1`, and set ownership of the directory:
+Create the private directory, add a Linux user account named `user1`, and set ownership and permissions of the directory:
 
 ```bash
 sudo mkdir -p /srv/samba/private
