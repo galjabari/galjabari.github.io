@@ -26,7 +26,7 @@ sudo nano /etc/samba/smb.conf
 
 Add the following section at the end of the file to create a public share that anyone on the network can read from and write to without authentication:
 
-```ini
+```
 [public]
    path = /srv/samba/public
    browsable = yes
@@ -75,7 +75,7 @@ sudo nano /etc/samba/smb.conf
 
 Add the following section at the end of the file:
 
-```ini
+```
 [private]
    path = /srv/samba/private
    browsable = yes
@@ -96,6 +96,7 @@ Create the private directory, add a Linux user account named `user1`, and set ow
 sudo mkdir -p /srv/samba/private
 sudo adduser user1
 sudo chown -R user1:user1 /srv/samba/private
+sudo chmod -R 750 /srv/samba/private
 ```
 
 Add `user1` to the Samba password database and set a Samba password when prompted:
@@ -104,7 +105,7 @@ Add `user1` to the Samba password database and set a Samba password when prompte
 sudo smbpasswd -a user1
 ```
 
-> **Note:** To restrict this share strictly to `user1`, you can also add `valid users = user1` under `[private]` and run `sudo chmod -R 750 /srv/samba/private`.
+> **Note:** To restrict this share strictly to `user1`, you can also add `valid users = user1` under `[private]`.
 
 Restart the Samba service and check its status:
 
@@ -123,7 +124,7 @@ sudo nano /etc/samba/smb.conf
 
 Add the following section at the end of the file:
 
-```ini
+```
 [shared]
    path = /srv/samba/shared
    browsable = yes
