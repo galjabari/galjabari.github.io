@@ -180,7 +180,7 @@ Replace `<SERVER_IP>` with your Samba server's IP address or hostname.
 
 ### From Windows
 
-Press **Win + R**, enter the share path, and press **Enter**:
+Open File Explorer, type the share path, and press **Enter**:
 
 - Public: `\\<SERVER_IP>\public`
 - Private: `\\<SERVER_IP>\private`
@@ -192,7 +192,7 @@ When prompted for credentials on the `private` or `shared` shares, enter the Sam
 
 ### From Linux
 
-Open the file manager, choose Other Locations / Connect to Server, and enter:
+Open the file manager, choose Other Locations / Connect to Server, and type:
 
 - `smb://<SERVER_IP>/public`
 - `smb://<SERVER_IP>/private`
